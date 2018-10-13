@@ -81,7 +81,10 @@ The android application has three parts in it:
 <img src="https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/Output4.jpeg?raw=true"  height="500" width="300">
 
 <img src="https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/Output5.jpeg?raw=true"  height="500" width="300">
+
+
 ***
+
 # Part II : 
 ## Ionic Framework
 The ionic application also has three parts

@@ -169,3 +169,16 @@ Ionic Application : Anusha
 
 ![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/Screen%20Shot%202018-10-13%20at%202.01.56%20AM.png?raw=true)
 
+***
+
+### References:
+
+https://youtu.be/QETnC6SEwa0
+
+https://www.kdnuggets.com/2017/02/machine-learning-data-science-apis-updated.html
+
+***
+
+### Conclusion:
+
+We have learned how Machine Learning can be used with Android and Ionic.

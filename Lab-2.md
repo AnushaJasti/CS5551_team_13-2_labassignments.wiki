@@ -21,7 +21,7 @@ Task 2: To create an ionic application which is a mashup of two web services out
 
 Task 1: For the Android application IBM Watson Speech recognition is used as the Machine Learning API, Camera as smartphone hardware and Firebase is used for Login and Registration Page.
 
-Task 2: For the Ionic application we have used as Machine Learning API and Google Video Search API. Camera, QR Code and Youtube Player as the Cordova plugins used.
+Task 2: For the Ionic application we have used as Machine Learning API and Google Video Search API. Camera and QR Code as the Cordova plugins used.
 
 ***
 # Part I : 

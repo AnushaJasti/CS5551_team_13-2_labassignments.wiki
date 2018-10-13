@@ -41,27 +41,31 @@ The android application has three parts in it:
 
 <img src="https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/Output1.jpeg?raw=true"  height="500" width="300">
 
+<img src="https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/Output3.jpeg?raw=true"  height="500" width="300">
+
 
 * Upon clicking the register button the page redirects to the RegisterActivity.class page from the Main page.
 
 ![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/intentandroid.PNG?raw=true)
 
-<img src="https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/Output1.jpeg?raw=true"  height="500" width="300">
-
 
 * The formats for the registration fields are also verified and if the details do not match then registration will be unsuccessful and also if the password entered is incorrect while logging in it shows a password mismatch.
 
+* If all the details for the registration page are not entered it prompts an error saying "Please fill in all the details" at the end of the page as a message.
+
 ![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/PasswordAuth.PNG?raw=true)
 
-
+<img src="https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/Output2.jpeg?raw=true"  height="500" width="300">
 
 
 **2.Home Activity:**
 
 * In the home activity we used the Machine Learning Watson's Visual Recognition API.
 
-IamOptions.Builder() function should be called with the API key inorder to retrieve results .
-https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/VisualAPIInput.PNG?raw=true
+* "IamOptions.Builder()" function should be called along with the API key inorder to retrieve results .
+
+![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/VisualAPIInput.PNG?raw=true)
+
 
 
 **3.Features : **
@@ -72,8 +76,8 @@ https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%2
 
 ![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/CameraOpen.PNG?raw=true)
 
-
 ![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/VisualAPICode.PNG?raw=true)
+
 
 ***
 # Part II : 

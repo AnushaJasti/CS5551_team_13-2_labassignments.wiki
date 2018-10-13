@@ -17,11 +17,22 @@ Task 1: To create an android application using any Machine Learning API and any 
 Task 2: To create an ionic application which is a mashup of two web services out of which one should be a machine learning and the other should be a cordova plugin.
 
 ***
+#Approach:
+
+Task 1: For the Android application IBM Watson Speech recognition is used as the Machine Learning API, Camera as smartphone hardware and Firebase is used for Login and Registration Page.
+
+Task 2: For the Ionic application we have used as Machine Learning API and Google Video Search API. Camera, QR Code and Youtube Player as the Cordova plugins used.
+
+***
 # Part I : 
 ## Android Application
-The android application has three parts in it
+The android application has three parts in it:
+
+
 1.The Login and Registration pages:
 In this page the user can register to the application. Once they are registered they can log in to the application whenever they want using their credentials.
+
+
 2.Home Activity:
 In the home activity we used the Machine Learning Watson's Visual Recognition API. 
 
@@ -41,3 +52,5 @@ For QR code we can enter any input and we get the input in the form of QR code.
 
 
 In Video search you can give the name of the video you want to search and you get the videos related to the search and also the channel in which they are present.
+***
+

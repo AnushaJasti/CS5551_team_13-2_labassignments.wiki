@@ -45,39 +45,68 @@ We use camera as the input for the Visual Recognition API.This API helps in reco
 The ionic application also has three parts
 1. It has a login and register page. The user has to register to the ionic application so that they can login.
 We use Firebase to store the user credentials and the images taken by the user.
-![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/FirebaseIonic.PNG?raw=true)
-This is the script code for firebase authentication.
 
-The login page has the login content that is the email and password.It also has two buttons, login- to login directly if you have already registered and register- to register if you are not registered.
+The following snippet is the script code for firebase authentication.
+
+![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/FirebaseIonic.PNG?raw=true)
+
+
+* The login page has the login content that is the email and password.It also has two buttons, login- to login directly if you have already registered and register- to register if you are not registered.
 
 ![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/Login.PNG?raw=true)
 
-The login function verifies the details entered from the firebase.
+
+<img src="https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/Output%201.jpeg?raw=true" height="500" width="300">
+
+
+* The login function verifies the details entered from the firebase.
 
 ![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/LoginFunction.PNG?raw=true)
 
+<img src="https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/Output%202.jpeg?raw=true" height="500" width="300">
 
-The logout page redirects to the login page when you click on the logout button.
+
+* The logout page redirects to the login page when you click on the logout button.
 
 ![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/LogoutRedirect.PNG?raw=true)
 
-2. It has a home page which consists of the Take Photo and Logout buttons.The camera used here is the Cordova plugin.
+
+2. It has a home page which consists of the Take Photo and Logout buttons.The camera used here is imported from the Cordova plugin.
 
 ![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/Camera.PNG?raw=true)
 
+<img src="https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/Output%203.jpeg?raw=true" height="500" width="300">
+
+<img src="https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/Output%204.jpeg?raw=true" height="500" width="300">
+
+* These are the pages we created which a user can access after logging in.
+
+<img src="https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/Output%205.jpeg?raw=true" height="500" width="300">
+
+
 3. We use QR code and Video Search to create a mashup application.
 
-For QR code we can enter any input in the text box and we get the input in the form of QR code.
+* For QR code we can enter any input in the text box and we get the input in the form of QR code.
 
-https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/Barcode.PNG?raw=true
+![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/Barcode.PNG?raw=true)
+
+<img src="https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/Output%206.jpeg?raw=true" height="500" width="300">
+
+<img src="https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/Output%207.jpeg?raw=true" height="500" width="300">
 
 
-In Video search you can give the name of the video you want to search and you get the videos related to the search and also the channel in which they are present.
+* In Video search you can give the name of the video you want to search and you get the videos related to the search and also the channel in which they are present.
 
-This GooGle API is used to search videos.
+* This is Google Video Search API which is used to search videos.
+
 ![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/VideoAPI.PNG?raw=true)
 
-We will have a text box to enter the input that is the name of the video you want to search and you get all the results related to the channel and also in which channel they are available.
+
+* We will have a text box to enter the input that is the name of the video you want to search and you get all the results related to the channel and also in which channel they are available.
+
 ![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/VideoSearch.PNG?raw=true)
+
+<img src="https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/Output%208.jpeg?raw=true" height="500" width="300">
+
 ***
 

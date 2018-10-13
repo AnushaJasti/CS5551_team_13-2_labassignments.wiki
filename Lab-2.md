@@ -9,7 +9,7 @@ Member 2 : Joshmitha Tammareddy
 Class ID : 49
 
 ***
-Objective:
+**Objective :**
 
 Task 1: To create an android application using any Machine Learning API and any of the smart phone hardware features like Sensors/Camera/Media/Connectivity/Maps etc.
 

@@ -34,6 +34,9 @@ In this page the user can register to the application. Once they are registered 
 To deploy Firebase into Android we use the following code which we get when we create our firebase account in chrome.
 ![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/FirebaseAndroid.PNG?raw=true)
 
+Upon clicking the register button the page redirects to the RegisterActivity.class page from the Main page.
+![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/intentandroid.PNG?raw=true)
+
 
 The registration details entered are verified from the firebase and it the details donot match then registration will be unsuccessful and also if the password entered is incorrect while logging in it shows a password mismatch.
 
@@ -42,10 +45,17 @@ The registration details entered are verified from the firebase and it the detai
 
 
 2.Home Activity:
-In the home activity we used the Machine Learning Watson's Visual Recognition API. 
+In the home activity we used the Machine Learning Watson's Visual Recognition API.
+
+IamOptions.Builder() function should be called with the API key inorder to retrieve results .
+https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/VisualAPIInput.PNG?raw=true
 
 3.Features:
 We use camera as the input for the Visual Recognition API.This API helps in recognizing the image taken and displays the name of the item in the image.
+
+This is the code required to open camera in our application.
+![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/CameraOpen.PNG?raw=true)
+![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/VisualAPICode.PNG?raw=true)
 
 ***
 # Part II : 

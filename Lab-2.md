@@ -157,3 +157,15 @@ The following snippet is the script code for firebase authentication.
 
 ### Video Link :  
 https://drive.google.com/open?id=1wYbn_yYioljrbWOmcN-kjg07TEoD44Ng
+
+***
+
+### Contribution:
+
+
+Android Application : Joshmitha
+
+Ionic Application : Anusha
+
+![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/Screen%20Shot%202018-10-13%20at%202.01.56%20AM.png?raw=true)
+

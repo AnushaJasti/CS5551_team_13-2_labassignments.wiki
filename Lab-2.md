@@ -29,7 +29,7 @@ Task 2: For the Ionic application we have used as Machine Learning API and Googl
 The android application has three parts in it:
 
 
-**1.The Login and Registration pages:**
+**1.The Login and Registration pages :**
 
 * In this page the user can register to the application. Once they are registered they can log in to the application whenever they want using their credentials.
 * To deploy Firebase into Android we use the following code which we get when we create our firebase account in chrome.
@@ -58,7 +58,7 @@ The android application has three parts in it:
 <img src="https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/Output2.jpeg?raw=true"  height="500" width="300">
 
 
-**2.Home Activity:**
+**2.Home Activity :**
 
 * In the home activity we used the Machine Learning Watson's Visual Recognition API.
 
@@ -68,7 +68,7 @@ The android application has three parts in it:
 
 
 
-**3.Features : **
+**3.Features :**
 
 * We use camera as the input for the Visual Recognition API.This API helps in recognizing the image taken and displays the name of the item in the image.
 
@@ -78,7 +78,9 @@ The android application has three parts in it:
 
 ![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/VisualAPICode.PNG?raw=true)
 
+<img src="https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/Output4.jpeg?raw=true"  height="500" width="300">
 
+<img src="https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/Output5.jpeg?raw=true"  height="500" width="300">
 ***
 # Part II : 
 ## Ionic Framework

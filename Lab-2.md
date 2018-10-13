@@ -17,7 +17,7 @@ Task 1: To create an android application using any Machine Learning API and any 
 Task 2: To create an ionic application which is a mashup of two web services out of which one should be a machine learning and the other should be a cordova plugin.
 
 ***
-#Approach:
+**Approach :**
 
 Task 1: For the Android application IBM Watson Speech recognition is used as the Machine Learning API, Camera as smartphone hardware and Firebase is used for Login and Registration Page.
 

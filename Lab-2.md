@@ -31,6 +31,14 @@ The android application has three parts in it:
 
 1.The Login and Registration pages:
 In this page the user can register to the application. Once they are registered they can log in to the application whenever they want using their credentials.
+To deploy Firebase into Android we use the following code which we get when we create our firebase account in chrome.
+![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/FirebaseAndroid.PNG?raw=true)
+
+
+The registration details entered are verified from the firebase and it the details donot match then registration will be unsuccessful and also if the password entered is incorrect while logging in it shows a password mismatch.
+
+![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%202/Documentation/PasswordAuth.PNG?raw=true)
+
 
 
 2.Home Activity:

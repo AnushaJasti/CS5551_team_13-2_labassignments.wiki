@@ -1,5 +1,3 @@
-### Welcome to the wiki of Team 13-2
-
 ### Member 1 : Anusha Jasti
 
 ### Class ID : 18

@@ -32,15 +32,14 @@ To develop an application to perform CRUD operations on it using MongoDb and als
 
 
 * Here contact is added
-
-
-
+![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%203/Documentation/Screen%20Shot%202018-12-03%20at%2011.58.17%20PM.png?raw=true)
 
 * Contact is updated
-
+![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%203/Documentation/Screen%20Shot%202018-12-03%20at%2011.58.48%20PM.png?raw=true)
 
 
 * The contact is deleted
+![](https://github.com/AnushaJasti/CS5551_team_13-2_labassignments/blob/master/Lab%203/Documentation/Screen%20Shot%202018-12-03%20at%2011.59.12%20PM.png?raw=true)
 
 
 
